@@ -1,15 +1,25 @@
-Assessing the effect of sample bias correction in species distribution models
-========================================================================
+# Assessing the effect of sample bias correction in species distribution models
 
 ## Description
 
-This repository contains all the material (code and aggregated data) needed to perform the analysis and produce the tables and figures that can be found in [1]. This paper assesses the extent to which an acknowledged sample bias correction technique is likely to improve the ability of Species Distribution Models (SDMs) to predict species distributions in the absence of independent data.
+This repository contains all the material (code and aggregated data) needed to 
+perform the analysis and produce the tables and figures that can be found in 
+[ [1]](https://www.sciencedirect.com/science/article/pii/S1470160X22009608). 
+This paper assesses the extent to which an acknowledged sample bias correction 
+technique is likely to improve the ability of Species Distribution Models (SDMs) 
+to predict species distributions in the absence of independent data.
 
-The repository is composed of two folders: the folder **Data** containing the SDMs' outputs and the folder **Scripts** containing four R scripts used to process the data and extract some metrics (**ROI.R** and **Performance.R**) and to produce the different figures that can be found in the manuscript is Supporting Information (**Figures.R**) and the tables that can be found in the Supporting Information (**Tables_SI.R**).
+The repository is composed of two folders: the folder **Data** containing the 
+SDMs' outputs and the folder **Scripts** containing four R scripts used to 
+process the data and extract some metrics (**ROI.R** and **Performance.R**) 
+and to produce the different figures that can be found in the manuscript is 
+Supporting Information (**Figures.R**) and the tables that can be found in the 
+Supporting Information (**Tables_SI.R**).
 
 ## Data
 
-Two projection tables for both real and virtual species (**Projections_real_species** and **Projections_virtual_species**).
+Two projection tables for both real and virtual species 
+(**Projections_real_species** and **Projections_virtual_species**).
  
 - **Species:** Species name (64 real species or 21 virtual species)      
 - **Site:** Case study site (Grote Nete, Thau and Trondheim)
@@ -99,15 +109,22 @@ All the files are in csv format with column names and no row names (the value se
 - [Maxime Lenormand](https://www.maximelenormand.com/)
 - [Nicolas Dubos](https://scholar.google.fr/citations?user=R7md47gAAAAJ&hl=fr)
 
-## Reference
+## Reference and citation
 
-[1] Dubos *et al.* (2022) [Assessing the effect of sample bias correction in species distribution models](https://www.sciencedirect.com/science/article/pii/S1470160X22009608). *Ecological Indicators* 145, 109487.   
+If you use this code, please cite the following reference:
 
-## Citation
-
-If you use this code, please cite:
-
-Dubos *et al.* (2022) [Assessing the effect of sample bias correction in species distribution models](https://www.sciencedirect.com/science/article/pii/S1470160X22009608). *Ecological Indicators* 145, 109487.   
+[1] Dubos *et al.* (2022) [Assessing the effect of sample bias correction in species distribution models.](https://www.sciencedirect.com/science/article/pii/S1470160X22009608) 
+*Ecological Indicators* 145, 109487.   
 
 If you need help, find a bug, want to give me advice or feedback, please contact me!
-You can reach me at maxime.lenormand[at]inrae.fr
+
+## Repository mirrors
+
+This repository is mirrored on both GitLab and GitHub. You can access it via the following links:
+
+- **GitLab**: [https://gitlab.com/maximelenormand/sample-bias-correction-sdms](https://gitlab.com/maximelenormand/sample-bias-correction-sdms)  
+- **GitHub**: [https://github.com/maximelenormand/sample-bias-correction-sdms](https://github.com/maximelenormand/sample-bias-correction-sdms)  
+
+The repository is archived in Software Heritage:
+
+[![SWH](https://archive.softwareheritage.org/badge/origin/https://github.com/maximelenormand/sample-bias-correction-sdms/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/maximelenormand/sample-bias-correction-sdms)
