@@ -118,13 +118,8 @@ If you use this code, please cite the following reference:
 
 If you need help, find a bug, want to give me advice or feedback, please contact me!
 
-## Repository mirrors
+## Software Heritage
 
-This repository is mirrored on both GitLab and GitHub. You can access it via the following links:
-
-- **GitLab**: [https://gitlab.com/maximelenormand/sample-bias-correction-sdms](https://gitlab.com/maximelenormand/sample-bias-correction-sdms)  
-- **GitHub**: [https://github.com/maximelenormand/sample-bias-correction-sdms](https://github.com/maximelenormand/sample-bias-correction-sdms)  
-
-The repository is archived in Software Heritage:
+This repository is archived on Software Heritage:
 
 [![SWH](https://archive.softwareheritage.org/badge/origin/https://github.com/maximelenormand/sample-bias-correction-sdms/)](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/maximelenormand/sample-bias-correction-sdms)
