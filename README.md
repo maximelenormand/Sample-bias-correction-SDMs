@@ -114,7 +114,7 @@ All the files are in csv format with column names and no row names (the value se
 If you use this code, please cite the following reference:
 
 [1] Dubos *et al.* (2022) [Assessing the effect of sample bias correction in species distribution models.](https://www.sciencedirect.com/science/article/pii/S1470160X22009608) 
-*Ecological Indicators* 145, 109487.   
+*Ecological Indicators* 145, 109487. [[arXiv](https://arxiv.org/abs/2103.07107)]   
 
 If you need help, find a bug, want to give me advice or feedback, please contact me!
 
